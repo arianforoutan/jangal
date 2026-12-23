@@ -1,0 +1,40 @@
+@import 'vazirmatn/Vazirmatn-font-face.css';
+@import 'leaflet/dist/leaflet.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Vazirmatn', Tahoma, sans-serif;
+    direction: rtl;
+  }
+
+  /* Ensure coordinates, technical codes, and timestamps never scramble in RTL (PRD 4-2) */
+  .ltr-num {
+    direction: ltr;
+    unicode-bidi: isolate;
+    display: inline-block;
+  }
+}
+
+/* Custom Leaflet adjustments for RTL UI */
+.leaflet-container {
+  font-family: 'Vazirmatn', Tahoma, sans-serif !important;
+  background-color: #edf0ea !important;
+  z-index: 10;
+}
+
+.leaflet-control-scale-line {
+  direction: ltr;
+  font-family: 'Vazirmatn', Tahoma, sans-serif;
+  font-size: 10px;
+}
+
+.leaflet-popup-content {
+  direction: rtl;
+  text-align: right;
+  font-family: 'Vazirmatn', Tahoma, sans-serif;
+  margin: 10px 14px;
+}
