@@ -1,0 +1,30 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "is_demo": true,
+    "notice": "داده نمایشی (Demo / Not Validated) — مرز نمونه آموزشی پایلوت بلوط زاگرس در منطقه دالاب ایلام؛ جایگزین مرز رسمی مؤسسه نیست."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "زون پایلوت دالاب شمالی (داده نمایشی)",
+        "region": "ایلام - زاگرس میانی",
+        "dominant_species": "Quercus brantii",
+        "is_demo": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [46.315, 33.655],
+            [46.395, 33.655],
+            [46.405, 33.715],
+            [46.325, 33.720],
+            [46.315, 33.655]
+          ]
+        ]
+      }
+    }
+  ]
+}

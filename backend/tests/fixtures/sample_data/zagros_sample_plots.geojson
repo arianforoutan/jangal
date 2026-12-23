@@ -1,0 +1,74 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "is_demo": true,
+    "notice": "داده نمایشی (Demo / Not Validated) — قطعات نمونه پایش زمینی بلوط ایرانی"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "plot_code": "DLB-P01",
+        "date": "2025-07-10",
+        "species": "بلوط ایرانی (Quercus brantii)",
+        "elevation_m": 1840,
+        "canopy_cover": 42.0,
+        "canopy_condition": "moderate_dieback",
+        "severity": "moderate"
+      },
+      "geometry": { "type": "Point", "coordinates": [46.338, 33.678] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plot_code": "DLB-P02",
+        "date": "2025-07-10",
+        "species": "بلوط ایرانی (Quercus brantii)",
+        "elevation_m": 1915,
+        "canopy_cover": 28.5,
+        "canopy_condition": "severe_dieback",
+        "severity": "high"
+      },
+      "geometry": { "type": "Point", "coordinates": [46.354, 33.691] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plot_code": "DLB-P03",
+        "date": "2025-07-11",
+        "species": "بلوط ایرانی (Quercus brantii)",
+        "elevation_m": 1765,
+        "canopy_cover": 64.0,
+        "canopy_condition": "healthy",
+        "severity": "none"
+      },
+      "geometry": { "type": "Point", "coordinates": [46.374, 33.669] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plot_code": "DLB-P04",
+        "date": "2025-07-11",
+        "species": "بلوط ایرانی و بنه",
+        "elevation_m": 1880,
+        "canopy_cover": 36.0,
+        "canopy_condition": "moderate_dieback",
+        "severity": "moderate"
+      },
+      "geometry": { "type": "Point", "coordinates": [46.366, 33.702] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plot_code": "DLB-P05",
+        "date": "2025-07-12",
+        "species": "بلوط ایرانی (Quercus brantii)",
+        "elevation_m": 1790,
+        "canopy_cover": 58.0,
+        "canopy_condition": "light_thinning",
+        "severity": "low"
+      },
+      "geometry": { "type": "Point", "coordinates": [46.331, 33.704] }
+    }
+  ]
+}
